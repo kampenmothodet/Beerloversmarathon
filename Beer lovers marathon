@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beer Lovers Marathon Belgia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #fdfdfd;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(to right, black, gold, red);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+    }
+    h2 {
+      color: #d00000;
+      margin-top: 2rem;
+    }
+    ul {
+      list-style: "✔️ ";
+      padding-left: 1rem;
+    }
+    .cta {
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .cta a {
+      background: #d00000;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #eee;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Beer Lovers Marathon Belgia 🇧🇪🍺🏃‍♂️</h1>
+    <p>15.–18. mai 2026<br>Arrangert av Kampen mot hodet</p>
+  </header>
+
+  <section>
+    <h2>Hva er Beer Lovers Marathon?</h2>
+    <ul>
+      <li>Fullmaraton på 42 km i Liège</li>
+      <li>16 mat- og ølstasjoner underveis</li>
+      <li>Pasta Party kvelden før – musikk, DJ, åpen bar</li>
+      <li>After Party etter løpet – buffet og fri drikke</li>
+      <li>Kostymer og god stemning er en del av opplevelsen 🎉</li>
+      <li><a href="https://www.beerloversmarathon.be" target="_blank">Les mer på offisiell nettside</a></li>
+    </ul>
+
+    <h2>Hvorfor bli med?</h2>
+    <ul>
+      <li>Uslåelig kombinasjon av løping og fest</li>
+      <li>Sosialt fellesskap – bare 15 plasser</li>
+      <li>Vi ordner alt: fly, hotell, transport, startnummer, pasta party</li>
+      <li>Fokus på gode opplevelser sammen, både før og etter løpet</li>
+      <li>Ekstra løpeturer og bli-kjent-dager i Liège</li>
+    </ul>
+
+    <h2>Reiseplan</h2>
+    <p><b>15. mai:</b> Avreise til Brussel, transport til Liège, innsjekk<br>
+       <b>16. mai:</b> Lett løpetur / sightseeing, Pasta Party på kvelden<br>
+       <b>17. mai:</b> Maratondag – start kl. 09:30, 16 ølstasjoner, After Party<br>
+       <b>18. mai:</b> Guidet bytur i Liège + avskjedsøl, retur til Norge</p>
+
+    <h2>Dette er inkludert</h2>
+    <ul>
+      <li>Flyreise t/r Brussel</li>
+      <li>Transport til/fra Liège</li>
+      <li>3 netter på hotell (dobbeltrom)</li>
+      <li>Startplass i Beer Lovers Marathon</li>
+      <li>Pasta Party</li>
+      <li>After Party</li>
+      <li>Goodiebag</li>
+      <li>Gruppeopplegg og sosialt fellesskap</li>
+    </ul>
+
+    <h2>Praktisk info</h2>
+    <ul>
+      <li>Påmelding er bindende (ingen refusjon fra arrangør)</li>
+      <li>Egne reiseforsikringer må ordnes</li>
+      <li>Løpet krever fullføring innen kl. 16:00</li>
+      <li>Kostyme anbefales 😉</li>
+    </ul>
+
+    <h2>Pris</h2>
+    <p><b>Fra ca. 12 500 kr per deltaker (estimert)</b><br>
+    Inkluderer fly, hotell, startplass og fellesarrangementer.</p>
+
+    <h2>Påmelding</h2>
+    <ul>
+      <li>Kun 15 plasser – førstemann til mølla!</li>
+      <li>Påmelding via skjema eller e-post</li>
+      <li>Spørsmål? Kontakt oss på telefon / e-post</li>
+    </ul>
+
+    <div class="cta">
+      <a href="mailto:dinmail@eksempel.no">Meld interesse her</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>Arrangert av Kampen mot hodet – «Det sitter i hodet»</p>
+  </footer>
+</body>
+</html>
